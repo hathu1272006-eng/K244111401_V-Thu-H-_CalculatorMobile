@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Personal theme palette for Vũ Thu Hà (K244111401) -->
+    <color name="calc_bg">#FAF5F7</color>
+    <color name="calc_display_bg">#FFFFFF</color>
+    <color name="calc_display_stroke">#ECDFE5</color>
+    <color name="calc_header_badge_bg">#F3E5EC</color>
+    <color name="calc_text_primary">#2F2029</color>
+    <color name="calc_text_secondary">#8E6D7F</color>
+    <color name="calc_memory_text">#7A5368</color>
+    <color name="calc_key_number_bg">#FFFFFF</color>
+    <color name="calc_key_function_bg">#EFE3E9</color>
+    <color name="calc_key_function_text">#5A384B</color>
+    <color name="calc_key_clear_bg">#FBE1E6</color>
+    <color name="calc_key_clear_text">#C03956</color>
+    <color name="calc_key_operator_bg">#8C5476</color>
+    <color name="calc_key_equals_bg">#D96C8A</color>
+</resources>
